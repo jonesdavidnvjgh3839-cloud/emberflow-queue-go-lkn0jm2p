@@ -1,2 +1,10 @@
-# emberflow-queue-go-lkn0jm2p
-EmberFlow Queue Go port - distributed message queue with NATS and Kafka backends for high-throughput workloads.
+# EmberFlow Queue (Go port)
+
+A Go implementation of the EmberFlow Queue message broker.
+
+## Features
+
+- **NATS backend**: low-latency NATS JetStream support.
+- **Kafka backend**: Apache Kafka integration.
+- High-throughput stream processing.
+
